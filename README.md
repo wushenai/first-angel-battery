@@ -16,6 +16,15 @@
 
 ## 安装
 
+### 方式一：改版安装包（推荐）
+
+从 **Releases** 下载 `BatteryHub-Setup-1.1.4-first-angel.exe` 双击安装即可。
+它是一份 NSIS 安装包，内容 = BatteryHub 1.1.4 原版程序 + shim + 原版 HeadsetControl，
+安装路径 / 启动项 / 卸载项与原版一致（装好后 Dashboard 直接出现 FIRST ANGEL 电量）。
+支持静默安装：`BatteryHub-Setup-1.1.4-first-angel.exe /S /D=<目标目录>`。
+
+### 方式二：只替换后端 exe（给已装好 BatteryHub 的人）
+
 从 **Releases** 下载 `first-angel-shim-1.0.0.zip`，解压后执行：
 
 ```powershell
@@ -140,6 +149,8 @@ python -m PyInstaller --noconfirm --clean --onefile --console --name headsetcont
 | `probe/first_angel_battery.py` | 独立电量读取脚本（不依赖 BatteryHub） |
 | `docs/PROTOCOL.md` | 字节级协议说明 |
 | `docs/VERIFICATION.md` | 实测记录 |
+| `installer/first-angel.nsi` | 改版安装包脚本（NSIS） |
+| `installer/build-installer.ps1` | 打包改版安装包 |
 | `docs/img/` | 截图证据 |
 
 ## Credits / License
