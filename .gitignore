@@ -1,0 +1,10 @@
+# build outputs
+shim/build/
+shim/dist/
+shim/*.spec
+__pycache__/
+*.pyc
+
+# local scratch
+*.log
+*.tmp

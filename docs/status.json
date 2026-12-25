@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "updated": "2026-12-25T14:04:10Z",
+  "source": "snapshot",
+  "devices": [
+    {"key": "hsc:0000:0000", "name": "FIRST ANGEL", "kind": "headset", "via": "HeadsetControl", "percent": 48, "live": true, "charging": false, "asleep": false, "connected": true, "low": false, "levelText": "", "detail": "", "millivolts": 0},
+    {"key": "kysona:373B:1270", "name": "ATK A9 ULTRA MAX 2.0", "kind": "mouse", "via": "2.4 GHz receiver", "percent": 100, "live": true, "charging": true, "asleep": false, "connected": true, "low": false, "levelText": "", "detail": "", "millivolts": 4362},
+    {"key": "vgn:258A:010C:beiying", "name": "Gaming Keyboard", "kind": "keyboard", "via": "USB", "percent": 17, "live": true, "charging": false, "asleep": false, "connected": true, "low": true, "levelText": "", "detail": "", "millivolts": 0}
+  ]
+}
